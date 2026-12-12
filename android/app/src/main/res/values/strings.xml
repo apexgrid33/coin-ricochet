@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coin Ricochet</string>
+
+    <string name="brand_title">COIN RICOCHET</string>
+    <string name="brand_tagline">ONE COIN. THREE PLATES.</string>
+    <string name="loading_marker">LOADING</string>
+    <string name="loading_board">SETTING THE TABLE</string>
+
+    <string name="menu_tagline">CLEAR THE TABLE WITH A SINGLE COIN</string>
+    <string name="menu_hint">DRAG BACK TO AIM - RELEASE TO ROLL</string>
+
+    <string name="cta_play">PLAY</string>
+    <string name="cta_boards">BOARDS</string>
+    <string name="cta_rules">RULES</string>
+    <string name="cta_settings">SETTINGS</string>
+    <string name="cta_menu">MENU</string>
+    <string name="cta_roll">ROLL</string>
+    <string name="cta_rolling">ROLLING</string>
+    <string name="cta_roll_again">ROLL AGAIN</string>
+    <string name="cta_next_board">NEXT BOARD</string>
+    <string name="cta_resume">RESUME</string>
+    <string name="cta_restart">RESTART</string>
+
+    <string name="stat_unlocked">UNLOCKED</string>
+    <string name="stat_stars">STARS</string>
+    <string name="stat_badges">CLEAN BADGES</string>
+    <string name="stat_ricochets">RICOCHETS</string>
+    <string name="stat_par">PAR</string>
+    <string name="stat_best">BEST</string>
+
+    <string name="value_fraction">%1$d/%2$d</string>
+    <string name="value_plain">%1$d</string>
+    <string name="board_label">BOARD %1$02d</string>
+    <string name="board_par">PAR %1$d</string>
+    <string name="board_locked">LOCKED</string>
+    <string name="header_par_best">PAR %1$d - BEST %2$d</string>
+    <string name="header_par_only">PAR %1$d</string>
+    <string name="ricochet_chip">RICOCHETS %1$d</string>
+
+    <string name="chalk_label">CHALK %1$d</string>
+    <string name="spin_title">SPIN</string>
+    <string name="spin_left">L</string>
+    <string name="spin_none">0</string>
+    <string name="spin_right">R</string>
+    <string name="game_caption">DRAG TO AIM</string>
+    <string name="plate_number">%1$d</string>
+
+    <string name="result_win">TABLE CLEARED</string>
+    <string name="result_lose">COIN AT REST</string>
+    <string name="result_clean">CLEAN STRIKE</string>
+    <string name="result_sub_win">BOARD %1$02d SOLVED IN %2$d RICOCHETS</string>
+    <string name="result_sub_lose">THE COIN SETTLED AFTER %1$d RICOCHETS</string>
+
+    <string name="pause_title">TABLE PAUSED</string>
+    <string name="pause_body">THE COIN WAITS WHERE YOU LEFT IT</string>
+
+    <string name="boards_title">BOARDS</string>
+    <string name="boards_subtitle">%1$d OF %2$d STARS</string>
+
+    <string name="rules_title">RULES</string>
+    <string name="rules_subtitle">READ THE TABLE</string>
+    <string name="rule_one">DRAG BACK FROM THE COIN TO AIM</string>
+    <string name="rule_two">THE TEAL RING SHOWS YOUR FIRST BOUNCE</string>
+    <string name="rule_three">BUMPER RIBS: BRIGHT EDGE SPEEDS UP, PATINA EDGE KILLS SPEED</string>
+    <string name="rule_four">HIT PLATES 1 - 2 - 3 IN ORDER WITH ONE COIN</string>
+    <string name="rules_footer">FEWER RICOCHETS = MORE STARS - NO CHALK = CLEAN STRIKE</string>
+    <string name="rule_step">%1$d</string>
+
+    <string name="settings_title">SETTINGS</string>
+    <string name="settings_subtitle">TUNE THE TABLE</string>
+    <string name="setting_speed_title">REPLAY SPEED</string>
+    <string name="setting_speed_body">SLOW plays the shot at a readable pace so a long chain can be followed</string>
+    <string name="setting_speed_normal">NORMAL</string>
+    <string name="setting_speed_slow">SLOW</string>
+    <string name="setting_trails_title">SHOT TRAILS</string>
+    <string name="setting_trails_body">Keeps the last path on the felt while you line up the next shot</string>
+    <string name="setting_on">ON</string>
+    <string name="setting_off">OFF</string>
+    <string name="setting_pad_title">PAD SIDE</string>
+    <string name="setting_pad_body">Moves the chalk and spin chips for left handed play</string>
+    <string name="setting_pad_right">RIGHT</string>
+    <string name="setting_pad_left">LEFT</string>
+
+    <string name="state_next_target">next target</string>
+    <string name="state_cleared">cleared</string>
+    <string name="state_locked">locked</string>
+    <string name="state_pending">pending</string>
+    <string name="state_armed">armed</string>
+    <string name="state_ready">ready</string>
+    <string name="state_empty">empty</string>
+    <string name="state_selected">selected</string>
+    <string name="state_unselected">not selected</string>
+
+    <string name="cd_logo">Coin Ricochet emblem</string>
+    <string name="cd_home">Home</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_coin">Brass coin</string>
+    <string name="cd_plate">Numbered target plate</string>
+    <string name="cd_badge">Clean strike rosette</string>
+    <string name="cd_bumper">Ribbed brass bumper</string>
+</resources>
